@@ -1,0 +1,14 @@
+# MySQL de développement : une base par ticket (scripts/wt.sh). Port 3307, pour ne pas gêner un
+# MySQL déjà installé sur 3306. Le mot de passe ne vaut que pour ce conteneur, fermé au réseau.
+name: gestion-stages-dev
+services:
+  db:
+    image: mysql:8.4
+    environment:
+      MYSQL_ROOT_PASSWORD: dev
+    ports:
+      - "127.0.0.1:3307:3306"
+    volumes:
+      - db:/var/lib/mysql
+volumes:
+  db:

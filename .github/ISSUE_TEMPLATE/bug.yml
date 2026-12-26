@@ -1,0 +1,19 @@
+name: Bug
+description: Un comportement incorrect et reproductible
+labels: ["type/fix"]
+body:
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Comment le reproduire
+      placeholder: "1. Se connecter en tant que…"
+    validations: { required: true }
+  - type: textarea
+    id: resultat
+    attributes:
+      label: Résultat obtenu et résultat attendu
+    validations: { required: true }
+  - type: textarea
+    id: fichiers
+    attributes:
+      label: Fichiers pressentis

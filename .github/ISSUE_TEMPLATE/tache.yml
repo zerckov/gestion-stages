@@ -1,0 +1,38 @@
+name: Tâche
+description: Une unité de travail livrable en une PR
+body:
+  - type: textarea
+    id: objectif
+    attributes:
+      label: Objectif
+      description: Ce qui doit être vrai à la fin, et pour qui.
+    validations: { required: true }
+  - type: textarea
+    id: fichiers
+    attributes:
+      label: Fichiers pressentis
+      description: Ils servent à savoir quels tickets peuvent avancer en parallèle. Ajoute les labels shared/* concernés.
+    validations: { required: true }
+  - type: textarea
+    id: hors-perimetre
+    attributes:
+      label: Hors périmètre
+    validations: { required: true }
+  - type: textarea
+    id: criteres
+    attributes:
+      label: Critères d'acceptation
+      description: Chacun doit pouvoir être observé avant et après.
+      value: "- [ ] "
+    validations: { required: true }
+  - type: textarea
+    id: verifications
+    attributes:
+      label: Vérifications à lancer
+      value: "`scripts/wt.sh test <numéro>`"
+    validations: { required: true }
+  - type: textarea
+    id: dependances
+    attributes:
+      label: Dépendances et références
+      description: Ajoute aussi la relation « bloqué par » de GitHub.
